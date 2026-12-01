@@ -1,5 +1,18 @@
 [
   {
+    "id": "7748f54e-5f00-469a-ac64-7ba46ca00038",
+    "name": "رمل ايلايت اقتصادي 10 لتر",
+    "price": 9000,
+    "category": "العناية والنظافة",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/bf44fe1a-cc82-46eb-a7f5-957270e4555b.png",
+    "image_url": "assets/products/bf44fe1a-cc82-46eb-a7f5-957270e4555b.png"
+  },
+  {
     "id": "c8437ebd-1796-4984-afcb-f4c297023bda",
     "name": "Test10",
     "price": 56,
