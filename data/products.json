@@ -1,5 +1,18 @@
 [
   {
+    "id": "3906d8a3-ace3-44ff-9d9a-eac491dc5f51",
+    "name": "مكرافة بلاستك",
+    "price": 3000,
+    "category": "العناية والنظافة",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/df91b2f8-8673-46d2-bf86-4894c29e06bb.png",
+    "image_url": "assets/products/df91b2f8-8673-46d2-bf86-4894c29e06bb.png"
+  },
+  {
     "id": "f75ec752-212b-4dcf-a373-2e5b821fe565",
     "name": "مكافئة كلاب بسكت مغلف 100 غرام",
     "price": 6000,
