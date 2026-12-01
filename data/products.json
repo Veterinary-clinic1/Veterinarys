@@ -1,5 +1,18 @@
 [
   {
+    "id": "c4523698-5c6b-45a4-a60e-35957c8a0307",
+    "name": "ضرف حليب فيت بلاس",
+    "price": 1000,
+    "category": "أغذية الحيوانات",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/8b6ffbc2-9814-4d4a-8088-a52e9193c166.png",
+    "image_url": "assets/products/8b6ffbc2-9814-4d4a-8088-a52e9193c166.png"
+  },
+  {
     "id": "fef336bd-d614-4a3f-9ff0-c142e122e62e",
     "name": "حليب 260 غرام فيت بلاس",
     "price": 10000,
