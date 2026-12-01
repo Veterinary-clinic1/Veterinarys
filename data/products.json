@@ -1,5 +1,18 @@
 [
   {
+    "id": "39f189c0-0339-499a-a606-aad900d749fe",
+    "name": "سناك عظم ينكهة الحليب",
+    "price": 6000,
+    "category": "أغذية الحيوانات",
+    "animal": "dogs",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/41e12201-8f08-4786-b193-104e4335020c.png",
+    "image_url": "assets/products/41e12201-8f08-4786-b193-104e4335020c.png"
+  },
+  {
     "id": "f75ec752-212b-4dcf-a373-2e5b821fe565",
     "name": "مكافئة كلاب بسكت مغلف 100 غرام",
     "price": 6000,
