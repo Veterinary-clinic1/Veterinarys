@@ -1,5 +1,18 @@
 [
   {
+    "id": "43fe7364-d6d8-4b12-99c1-dba458d94e2f",
+    "name": "سناك كريم",
+    "price": 250,
+    "category": "أغذية الحيوانات",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/9d5abede-effe-4fd6-aa1e-9db2787f289a.png",
+    "image_url": "assets/products/9d5abede-effe-4fd6-aa1e-9db2787f289a.png"
+  },
+  {
     "id": "7748f54e-5f00-469a-ac64-7ba46ca00038",
     "name": "رمل ايلايت اقتصادي 10 لتر",
     "price": 9000,
