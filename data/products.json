@@ -1,5 +1,18 @@
 [
   {
+    "id": "fef336bd-d614-4a3f-9ff0-c142e122e62e",
+    "name": "حليب 260 غرام فيت بلاس",
+    "price": 10000,
+    "category": "أغذية الحيوانات",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/c20a6abc-6ceb-43e2-b14f-7de7090e1a6c.png",
+    "image_url": "assets/products/c20a6abc-6ceb-43e2-b14f-7de7090e1a6c.png"
+  },
+  {
     "id": "43fe7364-d6d8-4b12-99c1-dba458d94e2f",
     "name": "سناك كريم",
     "price": 250,
