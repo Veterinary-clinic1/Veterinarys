@@ -232,18 +232,5 @@
     "in_stock": true,
     "image_path": "assets/products/406a7974-4d06-4c7e-a2fd-5109200d62b9.jpg",
     "image_url": "assets/products/406a7974-4d06-4c7e-a2fd-5109200d62b9.jpg"
-  },
-  {
-    "id": "dbf95cfc-3f82-45e6-a54b-624f46eafb32",
-    "name": "كرامة",
-    "price": 100000000000,
-    "category": "أغذية الحيوانات",
-    "animal": "all",
-    "description": "كرامة للماعنده كرامة وهم غاليه متحصلها",
-    "tag": "جديد وحصري",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/f57228f0-dfac-4c8c-90db-3b95b753d42a.jpg",
-    "image_url": "assets/products/f57228f0-dfac-4c8c-90db-3b95b753d42a.jpg"
   }
 ]
