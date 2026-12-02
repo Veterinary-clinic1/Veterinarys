@@ -219,18 +219,5 @@
     "in_stock": true,
     "image_path": "assets/products/a02cdafc-f516-4496-a280-b0562c1afb35.jpg",
     "image_url": "assets/products/a02cdafc-f516-4496-a280-b0562c1afb35.jpg"
-  },
-  {
-    "id": "f4f820e9-78b3-4b37-81f7-5d9a94c5c376",
-    "name": "معلب دولمه مهروس ادلت",
-    "price": 2000,
-    "category": "أغذية الحيوانات",
-    "animal": "all",
-    "description": "انجب واشتري",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/406a7974-4d06-4c7e-a2fd-5109200d62b9.jpg",
-    "image_url": "assets/products/406a7974-4d06-4c7e-a2fd-5109200d62b9.jpg"
   }
 ]
