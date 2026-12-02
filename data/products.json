@@ -1,5 +1,18 @@
 [
   {
+    "id": "cc1ed11d-a19f-446c-b395-533eb408ca8c",
+    "name": "دود قبابي مغلف",
+    "price": 1000,
+    "category": "أغذية الحيوانات",
+    "animal": "birds",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/421486f3-884b-42e9-bb08-89de0b3dd5a8.png",
+    "image_url": "assets/products/421486f3-884b-42e9-bb08-89de0b3dd5a8.png"
+  },
+  {
     "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
     "name": "لعبة سنارة بلاستك",
     "price": 2000,
