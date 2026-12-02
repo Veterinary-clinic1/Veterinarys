@@ -1,5 +1,18 @@
 [
   {
+    "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
+    "name": "لعبة سنارة بلاستك",
+    "price": 2000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "0bc8b8c5-7398-48e3-9a86-cb8812a0f2ea",
     "name": "صحن بلاستك مزدوج صغسر",
     "price": 2000,
