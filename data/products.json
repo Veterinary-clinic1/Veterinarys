@@ -1,5 +1,18 @@
 [
   {
+    "id": "0f12eff6-3e1e-4e07-b040-17051901898e",
+    "name": "لعبة كرة",
+    "price": 3000,
+    "category": "الإكسسوارات",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/70c987af-6995-4a11-84bc-b97faa3b6b0e.png",
+    "image_url": "assets/products/70c987af-6995-4a11-84bc-b97faa3b6b0e.png"
+  },
+  {
     "id": "c43a248a-cf2e-403e-856f-b942176659eb",
     "name": "طوق قطط",
     "price": 2000,
