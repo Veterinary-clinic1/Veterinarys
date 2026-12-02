@@ -1,5 +1,18 @@
 [
   {
+    "id": "c43a248a-cf2e-403e-856f-b942176659eb",
+    "name": "طوق قطط",
+    "price": 2000,
+    "category": "الإكسسوارات",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/3f905c69-a41e-4e1b-96df-1bc6b3c1e1be.png",
+    "image_url": "assets/products/3f905c69-a41e-4e1b-96df-1bc6b3c1e1be.png"
+  },
+  {
     "id": "39f189c0-0339-499a-a606-aad900d749fe",
     "name": "سناك عظم ينكهة الحليب",
     "price": 6000,
