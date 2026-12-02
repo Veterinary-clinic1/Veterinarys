@@ -1,5 +1,18 @@
 [
   {
+    "id": "0bc8b8c5-7398-48e3-9a86-cb8812a0f2ea",
+    "name": "صحن بلاستك مزدوج صغسر",
+    "price": 2000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "0f12eff6-3e1e-4e07-b040-17051901898e",
     "name": "لعبة كرة",
     "price": 3000,
