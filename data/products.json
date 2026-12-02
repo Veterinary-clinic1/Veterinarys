@@ -91,19 +91,6 @@
     "image_url": "assets/products/bf44fe1a-cc82-46eb-a7f5-957270e4555b.png"
   },
   {
-    "id": "c8437ebd-1796-4984-afcb-f4c297023bda",
-    "name": "Test10",
-    "price": 56,
-    "category": "أغذية الحيوانات",
-    "animal": "birds",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
-  },
-  {
     "id": "ce65d897-aa2f-4168-8291-e88e871853dc",
     "name": "Test8",
     "price": 1500,
