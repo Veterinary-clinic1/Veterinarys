@@ -1,5 +1,18 @@
 [
   {
+    "id": "f382975f-8888-4fe5-a051-7b50e4841d6f",
+    "name": "صحن طعام ستيل لقفص الطيور",
+    "price": 6000,
+    "category": "المستلزمات البيطرية",
+    "animal": "birds",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/05638301-52e8-4c2f-8917-15a628537f08.jpg",
+    "image_url": "assets/products/05638301-52e8-4c2f-8917-15a628537f08.jpg"
+  },
+  {
     "id": "cc1ed11d-a19f-446c-b395-533eb408ca8c",
     "name": "دود قبابي مغلف",
     "price": 1000,
