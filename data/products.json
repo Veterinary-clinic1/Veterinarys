@@ -258,18 +258,5 @@
     "in_stock": true,
     "image_path": "assets/products/f2102051-e2a0-40b0-9e31-c8069a3035d5.jpg",
     "image_url": "assets/products/f2102051-e2a0-40b0-9e31-c8069a3035d5.jpg"
-  },
-  {
-    "id": "b58c9bd1-9eb1-487d-a001-234d9de1dcc7",
-    "name": "Test 1",
-    "price": 2000,
-    "category": "أغذية الحيوانات",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/29fdf470-d013-409a-a7a3-9dafd71fe29c.jpg",
-    "image_url": "assets/products/29fdf470-d013-409a-a7a3-9dafd71fe29c.jpg"
   }
 ]
