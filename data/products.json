@@ -219,18 +219,5 @@
     "in_stock": true,
     "image_path": "assets/products/2ed0b5e1-5467-41b5-8c03-f5cddfec0fd8.jpg",
     "image_url": "assets/products/2ed0b5e1-5467-41b5-8c03-f5cddfec0fd8.jpg"
-  },
-  {
-    "id": "fe161a80-4629-46e4-b480-fa0b3abeb4b9",
-    "name": "Test 5",
-    "price": 15000,
-    "category": "أغذية الحيوانات",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/43e1f17f-90b0-450e-93b7-1fb6cdee02fa.jpg",
-    "image_url": "assets/products/43e1f17f-90b0-450e-93b7-1fb6cdee02fa.jpg"
   }
 ]
