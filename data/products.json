@@ -1,5 +1,18 @@
 [
   {
+    "id": "0bc8b8c5-7398-48e3-9a86-cb8812a0f2ea",
+    "name": "صحن بلاستك مزدوج صغير",
+    "price": 2000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/a5f5daf1-ec78-47a2-b87f-ddbfb272cc2d.png",
+    "image_url": "assets/products/a5f5daf1-ec78-47a2-b87f-ddbfb272cc2d.png"
+  },
+  {
     "id": "f382975f-8888-4fe5-a051-7b50e4841d6f",
     "name": "صحن طعام ستيل لقفص الطيور",
     "price": 6000,
@@ -28,19 +41,6 @@
   {
     "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
     "name": "لعبة سنارة بلاستك",
-    "price": 2000,
-    "category": "المستلزمات البيطرية",
-    "animal": "cats",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
-  },
-  {
-    "id": "0bc8b8c5-7398-48e3-9a86-cb8812a0f2ea",
-    "name": "صحن بلاستك مزدوج صغسر",
     "price": 2000,
     "category": "المستلزمات البيطرية",
     "animal": "cats",
