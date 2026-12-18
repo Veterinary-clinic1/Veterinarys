@@ -232,18 +232,5 @@
     "in_stock": true,
     "image_path": "assets/products/43e1f17f-90b0-450e-93b7-1fb6cdee02fa.jpg",
     "image_url": "assets/products/43e1f17f-90b0-450e-93b7-1fb6cdee02fa.jpg"
-  },
-  {
-    "id": "4441b11a-88d6-4ab8-9e0e-e6c2ba1cbc39",
-    "name": "Test 4",
-    "price": 2000,
-    "category": "أغذية الحيوانات",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/173a8912-2809-48a7-92ac-32191b5cdfc6.jpg",
-    "image_url": "assets/products/173a8912-2809-48a7-92ac-32191b5cdfc6.jpg"
   }
 ]
