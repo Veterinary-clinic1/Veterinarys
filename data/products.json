@@ -1,5 +1,18 @@
 [
   {
+    "id": "391775b1-c4c9-4266-9011-bcf6ff9cb696",
+    "name": "منضف اذن ومنضف عين فيت بلاس",
+    "price": 6000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/5827ad7e-7901-4fcf-8d1a-1c83d91837a7.png",
+    "image_url": "assets/products/5827ad7e-7901-4fcf-8d1a-1c83d91837a7.png"
+  },
+  {
     "id": "0482f9bb-e0c7-429b-a7cc-1f5c6f0b1931",
     "name": "عطر فيت بلاس 30ml",
     "price": 5000,
