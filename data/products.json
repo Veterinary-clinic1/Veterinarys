@@ -180,18 +180,5 @@
     "in_stock": true,
     "image_path": "",
     "image_url": ""
-  },
-  {
-    "id": "e8f91e2b-adb1-4f6e-82d2-6ca648bb71f9",
-    "name": "Test7",
-    "price": 2000,
-    "category": "أغذية الحيوانات",
-    "animal": "cats",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "assets/products/da8b32fc-9bf3-4746-951f-ed41b5477ed5.jpg",
-    "image_url": "assets/products/da8b32fc-9bf3-4746-951f-ed41b5477ed5.jpg"
   }
 ]
