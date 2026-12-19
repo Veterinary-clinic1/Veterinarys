@@ -1,5 +1,18 @@
 [
   {
+    "id": "7041b0f0-1ad1-4887-9601-f034d18f543e",
+    "name": "شامبو حشرات للقطط والكلاب 300ml",
+    "price": 12000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "2b3f4741-b9a3-4c73-95a0-8643cd2fbb37",
     "name": "شامبو ميكونا للفطريات",
     "price": 12000,
