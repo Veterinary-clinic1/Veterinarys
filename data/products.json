@@ -1,5 +1,18 @@
 [
   {
+    "id": "be586a6a-df6c-4807-9808-417994c4eb75",
+    "name": "مقراضة مقص + مبرد",
+    "price": 3000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/c3215b10-659d-4bb4-aec0-c5fc343e5719.png",
+    "image_url": "assets/products/c3215b10-659d-4bb4-aec0-c5fc343e5719.png"
+  },
+  {
     "id": "2b3f4741-b9a3-4c73-95a0-8643cd2fbb37",
     "name": "شامبو ميكونا للفطريات",
     "price": 12000,
