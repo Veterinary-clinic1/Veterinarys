@@ -1,5 +1,18 @@
 [
   {
+    "id": "da2d95f0-b41e-4c48-9298-3fa725fcbe75",
+    "name": "عصارة فيتامينات بيرسا 100g",
+    "price": 10000,
+    "category": "المستلزمات البيطرية",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "1f9ed5bf-da16-4593-9f50-f390a6674a12",
     "name": "ممة قطط 60ml",
     "price": 4000,
