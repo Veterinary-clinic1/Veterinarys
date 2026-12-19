@@ -1,5 +1,18 @@
 [
   {
+    "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
+    "name": "لعبة سنارة بلاستك",
+    "price": 2000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/5ed0d078-eb1c-4b5e-bca4-0e79822a2191.png",
+    "image_url": "assets/products/5ed0d078-eb1c-4b5e-bca4-0e79822a2191.png"
+  },
+  {
     "id": "0bc8b8c5-7398-48e3-9a86-cb8812a0f2ea",
     "name": "صحن بلاستك مزدوج صغير",
     "price": 2000,
@@ -37,19 +50,6 @@
     "in_stock": true,
     "image_path": "assets/products/421486f3-884b-42e9-bb08-89de0b3dd5a8.png",
     "image_url": "assets/products/421486f3-884b-42e9-bb08-89de0b3dd5a8.png"
-  },
-  {
-    "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
-    "name": "لعبة سنارة بلاستك",
-    "price": 2000,
-    "category": "المستلزمات البيطرية",
-    "animal": "cats",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
   },
   {
     "id": "0f12eff6-3e1e-4e07-b040-17051901898e",
