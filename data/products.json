@@ -206,18 +206,5 @@
     "in_stock": true,
     "image_path": "assets/products/bf44fe1a-cc82-46eb-a7f5-957270e4555b.png",
     "image_url": "assets/products/bf44fe1a-cc82-46eb-a7f5-957270e4555b.png"
-  },
-  {
-    "id": "ce65d897-aa2f-4168-8291-e88e871853dc",
-    "name": "Test8",
-    "price": 1500,
-    "category": "أغذية الحيوانات",
-    "animal": "poultry",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
   }
 ]
