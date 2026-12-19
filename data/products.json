@@ -1,5 +1,18 @@
 [
   {
+    "id": "1d2313a5-2382-4f52-82a5-8c78672dd062",
+    "name": "منام قطط تثبطت على الزجاج",
+    "price": 12000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/d1cb7d26-67f9-47a1-966c-932dc433c61a.png",
+    "image_url": "assets/products/d1cb7d26-67f9-47a1-966c-932dc433c61a.png"
+  },
+  {
     "id": "da2d95f0-b41e-4c48-9298-3fa725fcbe75",
     "name": "عصارة فيتامينات بيرسا 100g",
     "price": 10000,
