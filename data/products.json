@@ -1,5 +1,18 @@
 [
   {
+    "id": "2b3f4741-b9a3-4c73-95a0-8643cd2fbb37",
+    "name": "شامبو ميكونا للفطريات",
+    "price": 12000,
+    "category": "المستلزمات البيطرية",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/9f55b2f5-1782-4d62-bceb-1ff4b9eaa03a.png",
+    "image_url": "assets/products/9f55b2f5-1782-4d62-bceb-1ff4b9eaa03a.png"
+  },
+  {
     "id": "1d2313a5-2382-4f52-82a5-8c78672dd062",
     "name": "منام قطط تثبطت على الزجاج",
     "price": 12000,
