@@ -1,5 +1,18 @@
 [
   {
+    "id": "1f9ed5bf-da16-4593-9f50-f390a6674a12",
+    "name": "ممة قطط 60ml",
+    "price": 4000,
+    "category": "المستلزمات البيطرية",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/7e96d6a6-6d09-436a-80b4-63938ba6f33b.png",
+    "image_url": "assets/products/7e96d6a6-6d09-436a-80b4-63938ba6f33b.png"
+  },
+  {
     "id": "f4dfa326-63e4-4a38-b1f4-b917e65deb19",
     "name": "كنل بلاستك عادي",
     "price": 10000,
