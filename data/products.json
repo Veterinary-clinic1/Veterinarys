@@ -1,5 +1,18 @@
 [
   {
+    "id": "f4dfa326-63e4-4a38-b1f4-b917e65deb19",
+    "name": "كنل بلاستك عادي",
+    "price": 10000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/a2aca889-03f3-46b3-ae6f-3b5b50c30b10.png",
+    "image_url": "assets/products/a2aca889-03f3-46b3-ae6f-3b5b50c30b10.png"
+  },
+  {
     "id": "12295c7e-53cd-4562-93d5-c734dd47329b",
     "name": "لعبة سنارة بلاستك",
     "price": 2000,
