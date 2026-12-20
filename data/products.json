@@ -1,5 +1,18 @@
 [
   {
+    "id": "6b830a8d-405c-4ce6-a5aa-d9dcad10d2b7",
+    "name": "شامبو بايو ديرما الطبي 150ml",
+    "price": 10000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "532c8243-5c82-44ac-bd49-91ca1dca1f7e",
     "name": "بودرة فطريات فيت بلس 200g",
     "price": 8000,
@@ -16,19 +29,6 @@
     "id": "04d91946-bfce-4bd3-835e-ab1a0e3654d5",
     "name": "شامبو بايو للعناية 150ml",
     "price": 8000,
-    "category": "العناية والنظافة",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
-  },
-  {
-    "id": "6b830a8d-405c-4ce6-a5aa-d9dcad10d2b7",
-    "name": "شامبو بايو ديرما الطبي 150ml",
-    "price": 10000,
     "category": "العناية والنظافة",
     "animal": "all",
     "description": "",
