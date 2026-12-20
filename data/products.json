@@ -1,5 +1,18 @@
 [
   {
+    "id": "7041b0f0-1ad1-4887-9601-f034d18f543e",
+    "name": "شامبو حشرات للقطط والكلاب 300ml",
+    "price": 12000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/19ca7cfc-aad4-46f6-a6a3-ea6fe36a5917.png",
+    "image_url": "assets/products/19ca7cfc-aad4-46f6-a6a3-ea6fe36a5917.png"
+  },
+  {
     "id": "da2d95f0-b41e-4c48-9298-3fa725fcbe75",
     "name": "عصارة فيتامينات بيرسا 100g",
     "price": 10000,
@@ -63,19 +76,6 @@
     "in_stock": true,
     "image_path": "assets/products/9f55b2f5-1782-4d62-bceb-1ff4b9eaa03a.png",
     "image_url": "assets/products/9f55b2f5-1782-4d62-bceb-1ff4b9eaa03a.png"
-  },
-  {
-    "id": "7041b0f0-1ad1-4887-9601-f034d18f543e",
-    "name": "شامبو حشرات للقطط والكلاب 300ml",
-    "price": 12000,
-    "category": "العناية والنظافة",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
   },
   {
     "id": "1d2313a5-2382-4f52-82a5-8c78672dd062",
