@@ -1,5 +1,18 @@
 [
   {
+    "id": "532c8243-5c82-44ac-bd49-91ca1dca1f7e",
+    "name": "بودرة فطريات فيت بلس 200g",
+    "price": 8000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/5a3b6956-32de-415f-9980-a724dfa2bc89.png",
+    "image_url": "assets/products/5a3b6956-32de-415f-9980-a724dfa2bc89.png"
+  },
+  {
     "id": "39ba44aa-c6b5-4578-8e8c-f313d1a5598f",
     "name": "لعبة مسارات للقطط",
     "price": 6000,
@@ -11,19 +24,6 @@
     "in_stock": true,
     "image_path": "assets/products/bca723d8-c68a-48c2-9d05-95d5cf9f4dcc.png",
     "image_url": "assets/products/bca723d8-c68a-48c2-9d05-95d5cf9f4dcc.png"
-  },
-  {
-    "id": "532c8243-5c82-44ac-bd49-91ca1dca1f7e",
-    "name": "بودرة فطريات فيت بلس 200g",
-    "price": 8000,
-    "category": "العناية والنظافة",
-    "animal": "all",
-    "description": "",
-    "tag": "",
-    "is_active": true,
-    "in_stock": true,
-    "image_path": "",
-    "image_url": ""
   },
   {
     "id": "04d91946-bfce-4bd3-835e-ab1a0e3654d5",
