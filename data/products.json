@@ -1,5 +1,18 @@
 [
   {
+    "id": "532c8243-5c82-44ac-bd49-91ca1dca1f7e",
+    "name": "بودرة فطريات فيت بلس 200g",
+    "price": 8000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "7041b0f0-1ad1-4887-9601-f034d18f543e",
     "name": "شامبو حشرات للقطط والكلاب 300ml",
     "price": 12000,
