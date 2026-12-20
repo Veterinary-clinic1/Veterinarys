@@ -1,5 +1,18 @@
 [
   {
+    "id": "3c29391c-9536-474b-bc26-b0c1febf5cb6",
+    "name": "مشط حشرات ستيل",
+    "price": 4000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "assets/products/a98ce25d-9eff-41fd-95f5-315a1087c2d3.png",
+    "image_url": "assets/products/a98ce25d-9eff-41fd-95f5-315a1087c2d3.png"
+  },
+  {
     "id": "532c8243-5c82-44ac-bd49-91ca1dca1f7e",
     "name": "بودرة فطريات فيت بلس 200g",
     "price": 8000,
