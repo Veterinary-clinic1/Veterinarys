@@ -1,5 +1,18 @@
 [
   {
+    "id": "dda9a586-a590-4b54-ad69-fd770e3dea06",
+    "name": "كف كلينس مرطب",
+    "price": 5000,
+    "category": "العناية والنظافة",
+    "animal": "all",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "3c29391c-9536-474b-bc26-b0c1febf5cb6",
     "name": "مشط حشرات ستيل",
     "price": 4000,
