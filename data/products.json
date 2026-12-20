@@ -1,5 +1,18 @@
 [
   {
+    "id": "aa48cd5d-8467-481b-9551-38295c29a529",
+    "name": "حقيبة كتف حجم صغير",
+    "price": 18000,
+    "category": "المستلزمات البيطرية",
+    "animal": "cats",
+    "description": "",
+    "tag": "",
+    "is_active": true,
+    "in_stock": true,
+    "image_path": "",
+    "image_url": ""
+  },
+  {
     "id": "dda9a586-a590-4b54-ad69-fd770e3dea06",
     "name": "كف كلينس مرطب",
     "price": 5000,
